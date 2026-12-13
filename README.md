@@ -147,7 +147,7 @@ Do not commit real `.env` files to GitHub.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YVKiber/Reservation-System-API.git
+git clone git@github.com:tqmvt/reservation-system-api.git
 cd Reservation-System-API
 ```
 
